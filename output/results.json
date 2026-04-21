@@ -1,0 +1,89 @@
+[
+  {
+    "source": "Email",
+    "rawMessage": "Hi, I tried logging in this morning and keep getting a 403 error. My account is arcvault.io/user/jsmith. This started after your update last Tuesday.",
+    "category": "Incident/Outage",
+    "priority": "High",
+    "confidence": 0.95,
+    "entities": {
+      "core": "The user is experiencing a 403 error when trying to log in after a recent update.",
+      "identifiers": [
+        "403",
+        "arcvault.io/user/jsmith"
+      ],
+      "urgency": "High"
+    },
+    "destinationQueue": "Engineering",
+    "escalationFlag": false,
+    "escalationReason": null,
+    "summary": "The user with account arcvault.io/user/jsmith is unable to log in due to a 403 error that started occurring after a recent update. This issue is of high urgency and requires immediate attention."
+  },
+  {
+    "source": "Web Form",
+    "rawMessage": "We'd love to see a bulk export feature for our audit logs. We're a compliance-heavy org and this would save us hours every month.",
+    "category": "Feature Request",
+    "priority": "Medium",
+    "confidence": 0.85,
+    "entities": {
+      "core": "The customer is requesting a bulk export feature for audit logs to save time on compliance.",
+      "identifiers": [],
+      "urgency": "Low"
+    },
+    "destinationQueue": "Product",
+    "escalationFlag": false,
+    "escalationReason": null,
+    "summary": "The customer is requesting a bulk export feature for audit logs to streamline their compliance processes, stating it would save them significant time each month. While they note their organization's compliance needs, the urgency for this feature appears to be low."
+  },
+  {
+    "source": "Support Portal",
+    "rawMessage": "Invoice #8821 shows a charge of $1,240 but our contract rate is $980/month. Can someone look into this?",
+    "category": "Billing Issue",
+    "priority": "High",
+    "confidence": 0.95,
+    "entities": {
+      "core": "There is a discrepancy in Invoice #8821, showing a charge of $1,240 instead of the contracted rate of $980/month.",
+      "identifiers": [
+        "#8821"
+      ],
+      "urgency": "Medium"
+    },
+    "destinationQueue": "Billing",
+    "escalationFlag": false,
+    "escalationReason": null,
+    "summary": "The customer has reported a discrepancy with Invoice #8821, which reflects a charge of $1,240 instead of the agreed contract rate of $980/month. They are requesting an investigation into this issue."
+  },
+  {
+    "source": "Email",
+    "rawMessage": "I'm not sure if this is the right place to ask, but is there a way to set up SSO with Okta? We're evaluating switching our auth provider.",
+    "category": "Technical Question",
+    "priority": "Low",
+    "confidence": 0.85,
+    "entities": {
+      "core": "The customer is inquiring about setting up SSO with Okta as they are evaluating switching their authentication provider.",
+      "identifiers": [
+        "Okta"
+      ],
+      "urgency": "Medium"
+    },
+    "destinationQueue": "IT/Security",
+    "escalationFlag": false,
+    "escalationReason": null,
+    "summary": "The customer is seeking guidance on setting up Single Sign-On (SSO) with Okta as they are considering changing their authentication provider. This inquiry has medium urgency."
+  },
+  {
+    "source": "Web Form",
+    "rawMessage": "Your dashboard stopped loading for us around 2pm EST. Checked our end — it's definitely on yours. Multiple users affected.",
+    "category": "Incident/Outage",
+    "priority": "High",
+    "confidence": 0.95,
+    "entities": {
+      "core": "The dashboard stopped loading for multiple users around 2pm EST.",
+      "identifiers": [],
+      "urgency": "High"
+    },
+    "destinationQueue": "Escalation Queue",
+    "escalationFlag": true,
+    "escalationReason": "Possible outage or broad customer impact",
+    "summary": "The customer reports that their dashboard stopped loading for multiple users around 2pm EST, indicating it is a server-side issue. Given the high urgency and impact on multiple users, this should be addressed immediately."
+  }
+]
